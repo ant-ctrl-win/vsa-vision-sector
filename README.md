@@ -92,7 +92,7 @@ Companion repositories:
 - [VisionSector Frontend](https://github.com/ant-ctrl-win/VisionSector-Frontend): web landing page and module dashboard.
 - [VisionSector VSHub](https://github.com/ant-ctrl-win/VisionSector-VSHub): Java REST backend and persistent module storage.
 
-The companion repositories currently require repository access. Their source publication is separate from this Android repository.
+The companion repositories currently contain documentation; their source publication is separate from this Android repository.
 
 ## Code map
 
